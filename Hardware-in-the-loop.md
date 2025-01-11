@@ -1,4 +1,4 @@
-img1: HIL frame
+![HIL frame](https://github.com/GimpelZhang/GaussianRPG/raw/main/images/HIL_frame.jpg)
 
 # 1. Hardware introduction
 
@@ -10,7 +10,7 @@ Here is the link to the D-Robotics RDK doc page: [RDK doc](https://developer.d-r
 
 The other key part of the HIL system is the image stream injection device, which simulates the camera. I find a chip suite in TaoBao ([RER-H2U-V2 TaoBao link](https://e.tb.cn/h.Tjy0b7mDeer7Tjk?tk=ce60ecvLKLO)), which works as a HDMI to USB converter. So this RER-H2U-V2 chip can take the image stream from HDMI as input, and output it through USB interface, working as an USB camera connected to the RDK suite.  
 
-img2: RER-H2U-V2
+![image converter](https://github.com/GimpelZhang/GaussianRPG/raw/main/images/image_converter.jpg)
 
 # 2. System setup
 
@@ -20,7 +20,7 @@ The time delay caused by the RER-H2U-V2 image converter is tested: first make th
 
 One of the test result pictures is shown below. 
 
-img3: time delay
+![time delay](https://github.com/GimpelZhang/GaussianRPG/raw/main/images/time_delay.jpg)
 
 The test shows the time delay is around 200ms. 
 
@@ -34,7 +34,7 @@ Run the script in the work station:
 
 `./scripts/simulator_launch_hil.sh ../output/waymo_full_exp/waymo_train_002_1cam/trajectory/ours_50000/cams_tape.json ../data/waymo/training/002/track/track_info.txt 98 6 waymo_train_002_1cam.yaml 10.0 2.0 25.0`
 
-img4: object detection result on the RDK X5
+![detection result](https://github.com/GimpelZhang/GaussianRPG/raw/main/images/detection_on_board.jpg)
 
 The picture shows the object detection result on the RDK X5. 
 
